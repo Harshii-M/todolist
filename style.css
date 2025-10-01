@@ -1,0 +1,43 @@
+:root {
+  --bg:#0f1724;
+  --card:#0b1220;
+  --muted:#9aa4b2;
+  --accent:#4f46e5;
+}
+*{box-sizing:border-box}
+body{
+  font-family:Arial, sans-serif;
+  margin:0;
+  background:#081229;
+  color:#e6eef8;
+  min-height:100vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding:28px
+}
+.app{width:100%;max-width:600px}
+
+header{margin-bottom:20px;text-align:center}
+header h1{font-size:22px;margin:0}
+header p{margin:6px 0;color:var(--muted);font-size:14px}
+
+.card{background:rgba(255,255,255,0.03); border-radius:12px;padding:18px}
+
+.controls{display:flex;gap:8px;margin-bottom:16px}
+.controls input{flex:1;padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.1);background:transparent;color:inherit}
+.controls button{background:var(--accent);border:none;padding:10px 14px;border-radius:8px;color:white;cursor:pointer}
+
+.progress-wrap{display:flex;align-items:center;gap:14px;margin:16px 0}
+.progress{flex:1;height:12px;background:rgba(255,255,255,0.1);border-radius:999px;overflow:hidden}
+.progress > span{display:block;height:100%;background:linear-gradient(90deg,var(--accent),#06b6d4);width:0%}
+.progress-label{color:var(--muted);font-size:13px}
+
+.task{display:flex;align-items:center;justify-content:space-between;padding:12px;border-radius:10px;margin-bottom:8px;background:rgba(255,255,255,0.05)}
+.task .left{display:flex;align-items:center;gap:10px}
+.task .title{font-weight:600}
+.task .title.done{text-decoration:line-through;color:var(--muted)}
+
+.actions button{background:transparent;border:none;color:var(--muted);cursor:pointer;font-size:16px}
+
+.empty{text-align:center;color:var(--muted);padding:20px}

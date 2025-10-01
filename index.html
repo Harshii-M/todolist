@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Task Manager</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <header>
+      <h1>Task Manager — Progress Tracker</h1>
+      <p>Simple task manager with localStorage</p>
+    </header>
+
+    <div class="card">
+      <form id="addForm" class="controls">
+        <input id="taskTitle" type="text" placeholder="Add a new task" required />
+        <button id="addBtn" type="submit">Add</button>
+      </form>
+
+      <div class="progress-wrap">
+        <div class="progress"><span id="progressBar"></span></div>
+        <div class="progress-label" id="progressLabel">0 of 0 tasks completed (0%)</div>
+      </div>
+
+      <div class="list" id="taskList"></div>
+      <div class="empty" id="emptyState">No tasks yet — add your first task above.</div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
